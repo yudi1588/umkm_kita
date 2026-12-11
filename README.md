@@ -9,7 +9,7 @@
 
 | Keterangan | Informasi |
 |---|---|
-| White Owl | Nama Tim |
+| Nama Tim | White Owl |
 | Nama Aplikasi | UMKM Kita |
 | Kategori | Web Application |
 | Kompetisi | Hackathon |
