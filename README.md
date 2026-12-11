@@ -9,7 +9,7 @@
 
 | Keterangan | Informasi |
 |---|---|
-| White Owl | [White Owl] |
+| White Owl | Nama Tim |
 | Nama Aplikasi | UMKM Kita |
 | Kategori | Web Application |
 | Kompetisi | Hackathon |
@@ -19,10 +19,10 @@
 
 | No. | Nama Anggota | Peran |
 |---|---|---|
-| 1. | [Imam Wahyudi] | Ketua Tim |
-| 2. | [Rifky Aditya Alim Pratama] | Anggota |
-| 3. | [Luqmanul Hakim] | Anggota |
-| 4. | [Mohamad Fahrur Rozi] | Anggota |
+| 1. | Imam Wahyudi | Ketua Tim |
+| 2. | Rifky Aditya Alim Pratama | Anggota |
+| 3. | Luqmanul Hakim | Anggota |
+| 4. | Mohamad Fahrur Rozi | Anggota |
 
 ---
 
